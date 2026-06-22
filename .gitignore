@@ -1,0 +1,26 @@
+# Virtual Environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Big data folders (DON'T upload these!)
+midi_files/
+preprocessed_data/
+saved_models/
+outputs/
+
+# Model weights (too big for GitHub)
+*.hdf5
+*.h5
+*.pkl
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
